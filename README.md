@@ -34,7 +34,7 @@ Portfolio content is a single `projects` array inside `portfolio.html`. Add one 
 ```js
 {
   id: 'myproject', index: '07', kind: 'rag chatbot', name: 'My Project',
-  url: 'https://myproject.badai.tech/', domain: 'myproject.badai.tech',
+  url: 'https://myproject.bad.ai.id/', domain: 'myproject.bad.ai.id',
   thumb: 'portfolio/myproject-home.png',
   blurb: 'One-line summary shown on the card.',
   tags: ['rag', 'privacy-first'],
